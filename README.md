@@ -1,7 +1,7 @@
 🏦 End-to-End IFRS 9 Credit Risk Modeling System
 Hệ thống đánh giá rủi ro tín dụng toàn diện, tự động hóa quy trình từ xử lý dữ liệu thô đến tính toán dự phòng (ECL) theo chuẩn mực báo cáo tài chính quốc tế IFRS 9.
 -------------------------------------------------------------------------------------------
-📖 Tổng quan (Overview) //thực ra thì còn hơi cùi 
+📖 Tổng quan (Overview) //thực ra thì còn hơi cùi// 
 Trong ngành tài chính ngân hàng hiện đại, việc chỉ dự đoán khách hàng "Có vỡ nợ hay không" (Binary Classification) là chưa đủ. Các ngân hàng cần biết chính xác "Cần trích lập bao nhiêu tiền dự phòng?" để tuân thủ chuẩn IFRS 9.
 
 Dự án này giải quyết bài toán trên bằng cách xây dựng hệ thống 3 mô hình liên kết:
