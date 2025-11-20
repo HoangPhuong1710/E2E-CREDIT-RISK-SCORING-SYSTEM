@@ -1,0 +1,14 @@
+# --- Core Data Science ---
+pandas
+numpy<2.0
+scikit-learn
+
+# --- Dashboard & Visualization ---
+streamlit
+plotly
+matplotlib
+seaborn
+
+# --- Utilities & Storage ---
+joblib
+pyarrow
